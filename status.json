@@ -1,5 +1,10 @@
 {
   "active": true,
   "betaKey": "994-TEST-2026",
-  "message": "994Launcher kapalı beta testi sona ermiştir. Tam sürüm çok yakında!"
+  "message_tr": "994Launcher kapalı beta testi şu an bakımda veya sona erdi.",
+  "message_az": "994Launcher'ın qapalı beta sınağı hazırda texniki baxış mərhələsindədir və ya artıq başa çatıb."
+  "message_en": "994Launcher closed beta is currently under maintenance or has ended.",
+  "message_ru": "Закрытое бета-тестирование 994Launcher на обслуживании или завершено."
 }
+
+
